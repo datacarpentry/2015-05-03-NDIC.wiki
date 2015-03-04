@@ -1,4 +1,5 @@
-# 2015 National Data Integrity Conference at CSU Data Carpentry Workshop
+# Data Carpentry Workshop
+## 2015 National Data Integrity Conference at CSU 
 ### May 3-4th, 2015 
 ###Location: 
 ###Time: 9:00am - 4:30pm
