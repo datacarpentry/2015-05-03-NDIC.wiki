@@ -6,10 +6,10 @@
 
 Etherpad: 
 
-Instructors and helpers will be available starting at **8:30am** both days to help with any installation issues. Please bring your own laptop and power cord, and plan to come early if you do not have all the required software (R, RStudio, and a command-line shell) installed. 
+Instructors and helpers will be available starting at **8:30am** both days to help with any installation issues. Please bring your own laptop and power cord, and plan to come early if you do not have all the required software (R, RStudio, and the Firefox SQLite plugin) installed. 
 
 **[Required Software & Installation Instructions](#software)** <br>
-Before the workshop, please install the required software (R, RStudio and the Firefox SQLite plugin). If you need help with installation, please just send us an email. 
+Before the workshop, please install the required software. If you need help with installation, please just send us an email. 
 
 A couple weeks before the workshop you will receive a link to a pre-assessment form. Please fill that out by the date requested, so we have a chance to know our audience in advance and will be able to assess how effective the workshop has been. 
 
