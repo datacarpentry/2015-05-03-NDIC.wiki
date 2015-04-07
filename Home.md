@@ -28,7 +28,7 @@ Data Carpentry's teaching is hands-on, so participants are required to bring the
 
 ### <a name="team"></a>Planning team
 **Host:** Shea Swauger (Colorado State)
-<br>**Instructors:** Tracy Teal (Data Carpentry)
+<br>**Instructors:** Natalie Robinson (NEON), Tracy Teal (Data Carpentry), Leah Wasser (NEON)
 <br>**Assistants:** 
 
 ### <a name="about"></a>About
