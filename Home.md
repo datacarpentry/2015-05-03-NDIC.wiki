@@ -18,7 +18,7 @@
 Data Carpentry's aim is to teach researchers basic concepts, skills, and tools for working with data so that they can get more done in less time, and with less pain.
 
 Our curriculum includes:
-* Day 1 morning: Data organization in spreadsheets and data cleaning withe OpenRefine
+* Day 1 morning: Data organization in spreadsheets and data cleaning with OpenRefine
 * Day 1 afternoon: Data management in SQL
 * Day 2 morning: Data analysis and visualization in R
 * Day 2 afternoon: Data analysis and visualization in R
