@@ -27,7 +27,7 @@ The concepts, skills, and tools we teach are domain-independent, but example pro
 Data Carpentry's teaching is hands-on, so participants are required to bring their own laptops. (We will provide instructions on setting up the required software several days in advance) There are no pre-requisites, and we will assume no prior knowledge about the tools.
 
 ### <a name="team"></a>Planning team
-**Host:** Shea Swauger (Colorado State)
+**Organizer:** Shea Swauger (Colorado State)
 <br>**Instructors:** Natalie Robinson (NEON), Tracy Teal (Data Carpentry), Leah Wasser (NEON)
 <br>**Assistants:** 
 
