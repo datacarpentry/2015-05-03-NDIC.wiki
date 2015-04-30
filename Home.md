@@ -61,7 +61,7 @@ Instructors and helpers will be available starting at **8:30am** both days to he
 It's important for the instructors to know who the audience is for each workshop. To give us information about 
 the participants for the workshop, please fill out a brief pre-workshop survey before the workshop.
 
-[Pre-workshop survey]( )
+[Pre-workshop survey](http://ucbpsych.qualtrics.com/SE/?SID=SV_et7UBO9joMfgXit )
 
 ### <a name="evaluation"></a>Workshop evaluation
 
@@ -80,7 +80,6 @@ Workshop materials will continue to be updated, and lessons used in the class wi
     - [R ggplot lesson](https://github.com/datacarpentry/R-ggplot2-ecology/blob/gh-pages/00-intro.Rmd)
 - SQL
     - [SQL Lesson](https://github.com/datacarpentry/2015-04-23-stanford/blob/gh-pages/sql-ecology/sql.md)
-
 
 
 
