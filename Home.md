@@ -63,9 +63,7 @@ the participants for the workshop, please fill out a brief pre-workshop survey b
 
 [Pre-workshop survey](http://ucbpsych.qualtrics.com/SE/?SID=SV_et7UBO9joMfgXit )
 
-### <a name="evaluation"></a>Workshop evaluation
-
-A couple weeks before the workshop you will receive a link to a pre-assessment form. Please fill that out by the date requested, so we have a chance to know our audience in advance and will be able to assess how effective the workshop has been.
+You will also receive a post-workshop survey after the workshop so you can provide feedback and help us gauge the effectiveness of the materials. 
 
 ## <a name="materials"></a>Workshop Materials 
 
@@ -80,7 +78,6 @@ Workshop materials will continue to be updated, and lessons used in the class wi
     - [R ggplot lesson](https://github.com/datacarpentry/R-ggplot2-ecology/blob/gh-pages/00-intro.Rmd)
 - SQL
     - [SQL Lesson](https://github.com/datacarpentry/2015-04-23-stanford/blob/gh-pages/sql-ecology/sql.md)
-
 
 
 
