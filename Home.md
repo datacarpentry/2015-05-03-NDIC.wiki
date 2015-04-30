@@ -10,9 +10,9 @@ Etherpad: [https://datacarpentry.etherpad.mozilla.org/58](https://datacarpentry.
    1.1 [Planning team](#team) <br>
    1.2 [About](#about) <br>
    1.3 [Logistics](#logistics) <br>
-2. [Before the workshop](#before)
+2. [Before the workshop](#before) <br>
     2.1 [Setup Instructions](#setup) <br>
-    2.2 [Workshop Survey](#surveys) 
+    2.2 [Workshop Survey](#surveys) <br>
 3. [Workshop materials](#materials)
 
 ## <a name="general"></a>General Information 
