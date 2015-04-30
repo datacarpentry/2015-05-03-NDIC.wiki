@@ -7,7 +7,7 @@
 1. [General Information](#general) <br>
    1.1 [Planning team](#team) <br>
    1.2 [About](#about) <br>
-   1.3 [Setup Instructions](#setup]) <br>
+   1.3 [Setup Instructions](#setup) <br>
    1.4 [Workshop Evaluation](#evaluation) 
 2. [Logistics](#logistics)
 3. [Workshop materials](#materials)
