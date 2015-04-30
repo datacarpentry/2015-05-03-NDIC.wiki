@@ -48,6 +48,8 @@ Data Carpentry's teaching is hands-on, so participants are required to bring the
 
 Any other logistics information - lunch, internet, etc will be included here. 
 
+### <a name="before">Before the Workshop
+
 ### <a name="setup"></a>Setup and Software Installation
 
 To participate in this Data Carpentry workshop, you will need working copies of the software described at the setup page. Please make sure to install everything (or at least to download the installers) before the start of your workshop. 
