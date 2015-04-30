@@ -4,6 +4,8 @@
 <br>**Location:** Morgan Library, Event Hall, Colorado State University
 <br>**Time:** 9:00am - 4:30pm
 
+Etherpad: [https://datacarpentry.etherpad.mozilla.org/58](https://datacarpentry.etherpad.mozilla.org/58)
+
 1. [General Information](#general) <br>
    1.1 [Planning team](#team) <br>
    1.2 [About](#about) <br>
@@ -65,11 +67,6 @@ the participants for the workshop, please fill out a brief pre-workshop survey b
 
 A couple weeks before the workshop you will receive a link to a pre-assessment form. Please fill that out by the date requested, so we have a chance to know our audience in advance and will be able to assess how effective the workshop has been.
 
-
-
-## <a name="materials"></a>Workshop materials
-**Etherpad:** [https://datacarpentry.etherpad.mozilla.org/58](https://datacarpentry.etherpad.mozilla.org/58)
-
 ## <a name="materials"></a>Workshop Materials 
 
 Workshop materials will continue to be updated, and lessons used in the class will be available here.
@@ -83,7 +80,6 @@ Workshop materials will continue to be updated, and lessons used in the class wi
     - [R ggplot lesson](https://github.com/datacarpentry/R-ggplot2-ecology/blob/gh-pages/00-intro.Rmd)
 - SQL
     - [SQL Lesson](https://github.com/datacarpentry/2015-04-23-stanford/blob/gh-pages/sql-ecology/sql.md)
-
 
 
 
