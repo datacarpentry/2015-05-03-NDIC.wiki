@@ -32,7 +32,7 @@ Data Carpentry's teaching is hands-on, so participants are required to bring the
 ### <a name="team"></a>Planning team
 **Organizer:** Shea Swauger (Colorado State)
 <br>**Instructors:** Natalie Robinson (NEON), Tracy Teal (Data Carpentry), Leah Wasser (NEON)
-<br>**Assistants:** 
+<br>**Assistants:** Matt Branan, Brandon Lemire, Wayne Hall, Corey Broeckling, Josh Hewitt
 
 ### <a name="about"></a>About
 **Who:** The course is aimed at graduate students, postdocs, research staff, and other researchers. 
@@ -80,7 +80,6 @@ Workshop materials will continue to be updated, and lessons used in the class wi
     - [R ggplot lesson](https://github.com/datacarpentry/R-ggplot2-ecology/blob/gh-pages/00-intro.Rmd)
 - SQL
     - [SQL Lesson](https://github.com/datacarpentry/2015-04-23-stanford/blob/gh-pages/sql-ecology/sql.md)
-
 
 
 
