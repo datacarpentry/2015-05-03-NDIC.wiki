@@ -32,7 +32,7 @@ Data Carpentry's teaching is hands-on, so participants are required to bring the
 ### <a name="team"></a>Planning team
 **Organizer:** Shea Swauger (Colorado State)
 <br>**Instructors:** Natalie Robinson (NEON), Tracy Teal (Data Carpentry), Leah Wasser (NEON)
-<br>**Assistants:** Matt Branan, Brandon Lemire, Wayne Hall, Corey Broeckling, Josh Hewitt
+<br>**Helpers:** Matt Branan, Brandon Lemire, Wayne Hall, Corey Broeckling, Josh Hewitt
 
 ### <a name="about"></a>About
 **Who:** The course is aimed at graduate students, postdocs, research staff, and other researchers. 
