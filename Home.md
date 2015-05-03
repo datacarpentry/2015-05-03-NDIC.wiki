@@ -1,6 +1,6 @@
 ## Data Carpentry Workshop
 ### 2015 National Data Integrity Conference at CSU 
-**May 3-4th, 2015**
+**May 5-6th, 2015**
 <br>**Location:** Morgan Library, Event Hall, Colorado State University
 <br>**Time:** 9:00am - 4:30pm
 
