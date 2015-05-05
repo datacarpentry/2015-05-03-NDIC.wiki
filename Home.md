@@ -72,7 +72,7 @@ You will also receive a post-workshop survey after the workshop so you can provi
 Workshop materials will continue to be updated, and lessons used in the class will be available here.
 
 - Data organization in spreadsheets
-    - [Data organization in spreadsheets lessons](http://datacarpentry.github.io/2015-04-23-stanford/excel-ecology/)
+    - [Data organization in spreadsheets lessons](http://datacarpentry.github.io/2015-05-03-NDIC/excel-ecology)
 - OpenRefine for data cleaning
     - [OpenRefine lessons](https://github.com/datacarpentry/OpenRefine-ecology/blob/gh-pages/00-starting-with-OpenRefine.md)
 - R lessons
@@ -80,7 +80,6 @@ Workshop materials will continue to be updated, and lessons used in the class wi
     - [R ggplot lesson](https://github.com/datacarpentry/R-ggplot2-ecology/blob/gh-pages/00-intro.Rmd)
 - SQL
     - [SQL Lesson](https://github.com/datacarpentry/2015-04-23-stanford/blob/gh-pages/sql-ecology/sql.md)
-
 
 
 
