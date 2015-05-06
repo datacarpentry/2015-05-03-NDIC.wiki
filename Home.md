@@ -77,10 +77,9 @@ Workshop materials will continue to be updated, and lessons used in the class wi
     - [OpenRefine lessons](https://github.com/datacarpentry/OpenRefine-ecology/blob/gh-pages/00-starting-with-OpenRefine.md)
 - R lessons
     - [R lessons](http://datacarpentry.github.io/2015-04-23-stanford/R-ecology/)
-    - [R ggplot lesson](https://github.com/datacarpentry/R-ggplot2-ecology/blob/gh-pages/00-intro.Rmd)
+    - [R ggplot lesson](https://github.com/tracykteal/R-ggplot2-ecology/blob/tkt-ndic/00-intro.Rmd)
 - SQL
     - [SQL Lesson](https://github.com/datacarpentry/2015-04-23-stanford/blob/gh-pages/sql-ecology/sql.md)
-
 
 
 
