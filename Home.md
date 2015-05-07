@@ -80,7 +80,8 @@ Workshop materials will continue to be updated, and lessons used in the class wi
     - [R ggplot lesson](https://github.com/tracykteal/R-ggplot2-ecology/blob/tkt-ndic/00-intro.Rmd)
 - SQL
     - [SQL Lesson](https://github.com/datacarpentry/2015-04-23-stanford/blob/gh-pages/sql-ecology/sql.md)
-
+- Capstone lesson
+    - [https://github.com/datacarpentry/2015-05-03-NDIC/blob/gh-pages/capstone.R](https://github.com/datacarpentry/2015-05-03-NDIC/blob/gh-pages/capstone.R)
 
 
 
